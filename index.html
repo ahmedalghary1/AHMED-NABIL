@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0F172A">
+  <meta name="description" content="Ahmed Nabil Mohamed — Junior System Administrator and IT Technical Support Specialist based in New Damietta, Egypt.">
+  <meta name="keywords" content="Ahmed Nabil Mohamed, Junior System Administrator, IT Technical Support, Help Desk, Windows Server, Active Directory, New Damietta">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ahmed Nabil Mohamed | Systems & IT Support Portfolio">
+  <meta property="og:description" content="Junior System Administrator and IT Technical Support Specialist.">
+  <meta property="og:image" content="assets/images/profile-source.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ahmed Nabil Mohamed | Systems & IT Support Portfolio">
+  <meta name="twitter:description" content="Junior System Administrator and IT Technical Support Specialist.">
+  <meta name="twitter:image" content="assets/images/profile-source.png">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <title>Ahmed Nabil Mohamed | Systems & IT Support Portfolio</title>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+  <div class="cursor-halo" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="Home">
+        <span class="brand__mark" id="brand-mark">AN</span>
+        <span class="brand__signal" aria-hidden="true"></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <div class="desktop-nav__links" id="desktop-nav-links"></div>
+        <span class="desktop-nav__indicator" id="nav-indicator" aria-hidden="true"></span>
+      </nav>
+      <div class="header__actions">
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Arabic"><span>EN</span><span aria-hidden="true">/</span><span>AR</span></button>
+        <a class="button button--small button--outline header__cv" id="header-cv" href="assets/cv/Ahmed-Nabil-CV.pdf" download="Ahmed-Nabil-CV.pdf" data-i18n="downloadCV">Download CV</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="menu-overlay" hidden></div>
+  <aside class="mobile-menu" id="mobile-menu" aria-hidden="true" aria-label="Mobile navigation">
+    <div class="mobile-menu__top"><span class="brand__mark">AN</span><button class="icon-button" id="menu-close" type="button" aria-label="Close menu">×</button></div>
+    <nav id="mobile-nav-links"></nav>
+    <a class="button button--primary" id="mobile-cv" href="assets/cv/Ahmed-Nabil-CV.pdf" download="Ahmed-Nabil-CV.pdf" data-i18n="downloadCV">Download CV</a>
+    <div class="mobile-menu__status"><span class="status-dot"></span><span data-i18n="systemsOperational">All systems operational</span></div>
+  </aside>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__network" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="container hero__layout">
+        <div class="hero__copy">
+          <div class="availability reveal"><span class="status-dot status-dot--pulse"></span><span id="hero-availability"></span><span class="availability__code">// OPEN_TO_WORK</span></div>
+          <p class="hero__eyebrow reveal" id="hero-eyebrow"></p>
+          <h1 class="hero__title reveal" id="hero-title"></h1>
+          <p class="hero__role reveal" id="hero-role"></p>
+          <p class="hero__bio reveal" id="hero-bio"></p>
+          <div class="hero__actions reveal">
+            <a class="button button--primary magnetic" href="#experience" data-i18n="viewProjects">View Experience</a>
+            <a class="button button--ghost" id="hero-cv" href="assets/cv/Ahmed-Nabil-CV.pdf" download="Ahmed-Nabil-CV.pdf" data-i18n="downloadCV">Download CV</a>
+          </div>
+          <div class="hero__socials reveal" id="hero-socials"></div>
+          <div class="hero__stats reveal" id="hero-stats"></div>
+        </div>
+          <div class="hero__visual reveal" data-parallax="0.025">
+          <div class="portrait-frame"><div class="portrait-frame__corners" aria-hidden="true"></div><img id="profile-image" src="assets/images/profile-source.png" alt="" width="768" height="1024"><span class="portrait-frame__label">ID: AN / IT-SUPPORT</span></div>
+          <div class="status-panel status-panel--top"><span class="status-dot"></span><div><small data-i18n="networkStatus">Network Status</small><strong data-i18n="online">Online</strong></div><span class="signal-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="status-panel status-panel--side"><small data-i18n="systemHealth">System Health</small><strong data-i18n="stable">Stable</strong><div class="health-line"><i></i></div></div>
+          <div class="terminal-widget" aria-label="Terminal status"><div class="terminal-widget__bar"><span></span><span></span><span></span><b>infra-status.sh</b></div><pre><code><span>$</span> whoami
+network-specialist
+
+<span>$</span> status
+available-for-opportunities</code></pre></div>
+        </div>
+      </div>
+      <div class="tech-marquee" aria-label="Technologies"><div id="tech-marquee-track"></div></div>
+    </section>
+
+    <div id="dynamic-sections"></div>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer__grid">
+      <div><a class="brand footer__brand" href="#home"><span class="brand__mark">AN</span><span id="footer-name"></span></a><p id="footer-role"></p><p class="footer__motto" data-i18n="footerMotto">Designed around reliability, clarity and performance.</p></div>
+      <div class="footer__links" id="footer-links"></div>
+      <div class="footer__socials" id="footer-socials"></div>
+    </div>
+    <div class="container footer__bottom"><p>© <span id="current-year"></span> <span id="copyright-name"></span>. <span data-i18n="rights">All rights reserved.</span></p><button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top"><span data-i18n="backToTop">Back to top</span><span aria-hidden="true">↑</span></button></div>
+  </footer>
+
+  <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="project-modal__backdrop" data-close-modal></div>
+    <div class="project-modal__panel" role="document">
+      <button class="project-modal__close icon-button" type="button" data-close-modal aria-label="Close project details">×</button>
+      <div id="project-modal-content"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="application/ld+json" id="person-schema"></script>
+  <script src="js/data.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
