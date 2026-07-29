@@ -18,7 +18,7 @@ const portfolioData = {
       en: "Junior System Administrator and IT Technical Support Specialist with hands-on experience in help desk operations, end-user support, Windows environments, network troubleshooting, system maintenance and IT infrastructure support. Experienced in diagnosing hardware and software issues, supporting network devices and delivering on-site and remote assistance. Familiar with Windows Server, Active Directory, Group Policy, virtualization, backup concepts and Linux fundamentals.",
       ar: "مسؤول أنظمة مبتدئ وأخصائي دعم فني بخبرة عملية في مكاتب الدعم وخدمة المستخدمين وبيئات Windows ومعالجة أعطال الشبكات وصيانة الأنظمة ودعم البنية التحتية. لدي خبرة في تشخيص مشكلات الأجهزة والبرامج ودعم أجهزة الشبكات وتقديم المساعدة حضوريًا وعن بُعد، مع معرفة بـ Windows Server وActive Directory وGroup Policy والافتراضية ومفاهيم النسخ الاحتياطي وأساسيات Linux."
     },
-    image: "assets/images/profile-source.png",
+    image: "assets/images/profile-768.webp",
     email: "ahmed010nabile@gmail.com",
     phone: "+20 111 983 5833",
     location: { en: "New Damietta, Egypt", ar: "دمياط الجديدة، مصر" },

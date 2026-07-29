@@ -694,11 +694,16 @@ html[lang="ar"] .hero__title {
   clip-path: polygon(0 0, 88% 0, 100% 10%, 100% 100%, 12% 100%, 0 90%);
 }
 
+.portrait-frame picture {
+  display: block;
+  clip-path: inherit;
+}
+
 .portrait-frame img {
   width: 100%;
-  height: clamp(530px, 62vh, 650px);
-  object-fit: cover;
-  object-position: center 16%;
+  height: auto;
+  aspect-ratio: 1023 / 1537;
+  object-fit: contain;
   clip-path: inherit;
   filter: saturate(0.88) contrast(1.03);
 }

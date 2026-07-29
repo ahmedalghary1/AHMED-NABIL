@@ -26,7 +26,7 @@
   .hero__stats { grid-template-columns: repeat(2, 1fr); gap: 17px 0; }
   .hero__stats > div:nth-child(3) { padding-inline-start: 0; border: 0; }
   .hero__visual { padding-bottom: 95px; }
-  .portrait-frame img { height: 550px; }
+  .portrait-frame img { height: auto; }
   .status-panel--top { left: -2%; }
   .status-panel--side { right: -2%; }
   .section { padding: 92px 0; }
@@ -55,7 +55,7 @@
   html[lang="ar"] .hero__title { font-size: clamp(2.55rem, 10.8vw, 4.2rem); }
   .hero__bio { max-width: 620px; }
   .hero__visual { width: min(94%, 500px); padding-bottom: 125px; }
-  .portrait-frame img { height: min(680px, 120vw); }
+  .portrait-frame img { height: auto; }
   .status-panel--top { top: 6%; left: -1%; }
   .status-panel--side { top: 47%; right: -1%; }
   .terminal-widget { bottom: 74px; left: -1%; }
@@ -126,7 +126,7 @@
   .hero__stats > div { padding-inline: 10px; }
   .hero__visual { width: 100%; padding-bottom: 116px; }
   .portrait-frame { width: 93%; }
-  .portrait-frame img { height: min(630px, 128vw); }
+  .portrait-frame img { height: auto; }
   .status-panel { min-width: 150px; padding: 10px 12px; }
   .status-panel--top { left: -2px; }
   .status-panel--side { right: -2px; }
