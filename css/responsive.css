@@ -40,6 +40,8 @@
   .expertise__intro { margin: 0; }
   .project-card { grid-column: span 6; }
   .project-card--featured { grid-column: span 6; }
+  .credential-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .credential-card--certificate { grid-column: 1 / -1; }
   .experience-list,
   .education-list { margin-inline-start: 40px; }
   .contact__layout { gap: 48px; }
@@ -81,7 +83,8 @@
   .project-card--featured { grid-column: span 6; }
   .project-card__media,
   .project-card--featured .project-card__media { height: 230px; }
-  .certificates__visual { display: none; }
+  .credential-gallery { margin-bottom: 56px; }
+  .credential-card__media { height: 230px; }
   .certificate-timeline { display: block; overflow: visible; padding-inline-start: 34px; }
   .certificate-timeline::before { top: 0; bottom: 0; left: 14px; width: 1px; height: auto; background: linear-gradient(var(--color-primary), var(--color-secondary), transparent); }
   html[dir="rtl"] .certificate-timeline { padding-right: 34px; padding-left: 0; }
@@ -108,6 +111,9 @@
 
 @media (max-width: 560px) {
   .container { width: min(calc(100% - 28px), var(--container-width)); }
+  .credential-gallery { grid-template-columns: 1fr; gap: 14px; }
+  .credential-card--certificate { grid-column: auto; }
+  .credential-card__media { height: 220px; }
   .brand__mark { width: 40px; height: 40px; }
   .language-toggle { padding: 0 4px; }
   .hero { padding-top: calc(var(--header-height) + 42px); }

@@ -94,9 +94,36 @@ const portfolioData = {
   },
   projectFilters: ["All"],
   projects: [],
+  credentialImages: [
+    {
+      name: { en: "Networking Basics", ar: "أساسيات الشبكات" },
+      issuer: "Cisco Networking Academy",
+      type: { en: "Certificate", ar: "شهادة" },
+      image: "assets/images/certificate-1.png",
+      width: 1920,
+      height: 1280
+    },
+    {
+      name: { en: "Introduction to Network Security", ar: "مقدمة في أمن الشبكات" },
+      issuer: "Mahara-Tech · ITI",
+      type: { en: "Course Badge", ar: "شارة إتمام دورة" },
+      image: "assets/images/شارة 1.jpeg",
+      width: 512,
+      height: 512
+    },
+    {
+      name: { en: "Computer Network Fundamentals", ar: "أساسيات شبكات الحاسب" },
+      issuer: "Mahara-Tech · ITI",
+      type: { en: "Course Badge", ar: "شارة إتمام دورة" },
+      image: "assets/images/شارة 2.jpeg",
+      width: 512,
+      height: 512
+    }
+  ],
   certificates: [
     { name: { en: "Computer Network Fundamentals", ar: "أساسيات شبكات الحاسب" }, issuer: "Mahara Tech", date: { en: "Certification", ar: "شهادة" }, status: { en: "Completed", ar: "مكتملة" } },
     { name: { en: "Network Basics", ar: "أساسيات الشبكات" }, issuer: "Cisco Networking Academy", date: { en: "Certification", ar: "شهادة" }, status: { en: "Completed", ar: "مكتملة" } },
+    { name: { en: "Introduction to Network Security", ar: "مقدمة في أمن الشبكات" }, issuer: "Mahara Tech", date: { en: "Course Badge", ar: "شارة دورة" }, status: { en: "Completed", ar: "مكتملة" } },
     { name: { en: "CCNA", ar: "CCNA" }, issuer: "Technical Training", date: { en: "Training", ar: "تدريب" }, status: { en: "Listed on CV", ar: "مذكور في السيرة الذاتية" } },
     { name: { en: "MCSA", ar: "MCSA" }, issuer: "Technical Training", date: { en: "Training", ar: "تدريب" }, status: { en: "Listed on CV", ar: "مذكور في السيرة الذاتية" } },
     { name: { en: "CompTIA A+", ar: "CompTIA A+" }, issuer: "Technical Training", date: { en: "Training", ar: "تدريب" }, status: { en: "Listed on CV", ar: "مذكور في السيرة الذاتية" } },
@@ -118,7 +145,7 @@ const portfolioData = {
     sectionSkills: { en: "Technical Skills", ar: "المهارات التقنية" }, skillsLead: { en: "Capability mapped by discipline and practical depth — never arbitrary percentages.", ar: "قدرات مصنفة حسب المجال والعمق العملي، دون نسب تقديرية غير واقعية." },
     sectionExpertise: { en: "IT Support Expertise", ar: "خبرات الدعم الفني" }, topologyHint: { en: "Select or focus a node to inspect its role and connected path.", ar: "اختر عقدة أو ركز عليها لاستعراض دورها ومسارها المتصل." },
     sectionProjects: { en: "Selected Projects", ar: "مشاريع مختارة" }, projectsLead: { en: "Infrastructure work presented through the problem, the decision and the measurable outcome.", ar: "أعمال بنية تحتية تُعرض من خلال المشكلة والقرار والنتيجة القابلة للقياس." }, all: { en: "All", ar: "الكل" }, openProject: { en: "Open case study", ar: "فتح دراسة الحالة" }, featured: { en: "Featured", ar: "مميز" },
-    sectionCertificates: { en: "Certificates & Training", ar: "الشهادات والتدريب" }, certificatesLead: { en: "Certifications and technical training listed in the CV.", ar: "الشهادات والتدريبات التقنية المذكورة في السيرة الذاتية." }, credential: { en: "Credential", ar: "رقم الاعتماد" }, verify: { en: "Verify", ar: "تحقق" },
+    sectionCertificates: { en: "Certificates & Training", ar: "الشهادات والتدريب" }, certificatesLead: { en: "Certifications and technical training listed in the CV.", ar: "الشهادات والتدريبات التقنية المذكورة في السيرة الذاتية." }, credential: { en: "Credential", ar: "رقم الاعتماد" }, verify: { en: "Verify", ar: "تحقق" }, credentialGallery: { en: "Original certificates and course badges", ar: "الشهادات وشارات الدورات الأصلية" }, openCredential: { en: "View full size", ar: "عرض بالحجم الكامل" },
     sectionExperience: { en: "Experience", ar: "الخبرة" }, experienceLead: { en: "Hands-on environments where design decisions are tested against real failure modes.", ar: "بيئات عملية تُختبر فيها قرارات التصميم أمام حالات فشل واقعية." }, present: { en: "Present", ar: "حتى الآن" },
     sectionEducation: { en: "Education", ar: "التعليم" }, educationLead: { en: "Academic foundations connected to practical systems thinking.", ar: "أساس أكاديمي مرتبط بالتفكير العملي في النظم." }, relatedTopics: { en: "Related topics", ar: "موضوعات ذات صلة" },
     sectionContact: { en: "Start a Conversation", ar: "لنبدأ محادثة" }, contactLead: { en: "Building a reliable network or looking for an infrastructure professional? Send the context — I will respond with clarity.", ar: "هل تبني شبكة موثوقة أو تبحث عن متخصص بنية تحتية؟ أرسل التفاصيل وسأرد عليك بوضوح." }, contactEyebrow: { en: "Available for the right infrastructure team", ar: "متاح للانضمام إلى فريق بنية تحتية جاد" }, fullName: { en: "Full Name", ar: "الاسم الكامل" }, subject: { en: "Subject", ar: "الموضوع" }, message: { en: "Message", ar: "الرسالة" }, sendMessage: { en: "Send Message", ar: "إرسال الرسالة" }, sending: { en: "Sending…", ar: "جارٍ الإرسال…" }, namePlaceholder: { en: "Your name", ar: "اكتب اسمك" }, emailPlaceholder: { en: "you@company.com", ar: "you@company.com" }, subjectPlaceholder: { en: "Role or project context", ar: "تفاصيل الفرصة أو المشروع" }, messagePlaceholder: { en: "Tell me what you are building or hiring for…", ar: "أخبرني عن المشروع أو الوظيفة…" }, requiredError: { en: "This field is required.", ar: "هذا الحقل مطلوب." }, emailError: { en: "Enter a valid email address.", ar: "أدخل بريدًا إلكترونيًا صحيحًا." }, messageError: { en: "Please add at least 20 characters.", ar: "يرجى كتابة 20 حرفًا على الأقل." }, formSuccess: { en: "Demo message received. Connect the handler to Formspree or EmailJS when ready.", ar: "تم استلام الرسالة التجريبية. يمكن ربط النموذج لاحقًا بـ Formspree أو EmailJS." },
