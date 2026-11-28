@@ -3,7 +3,7 @@ const portfolioData = {
   settings: {
     defaultLanguage: "en",
     sectionOrder: ["about", "skills", "expertise", "projects", "certificates", "experience", "education", "contact"],
-    sections: { about: true, skills: true, expertise: true, projects: false, certificates: true, experience: true, education: true, contact: true }
+    sections: { about: true, skills: true, expertise: true, projects: true, certificates: true, experience: true, education: true, contact: true }
   },
   personal: {
     name: { en: "Ahmed Nabil Mohamed", ar: "أحمد نبيل محمد" },
@@ -92,8 +92,45 @@ const portfolioData = {
     ],
     links: [["internet","router"],["router","switch"],["switch","endpoint"],["switch","services"],["endpoint","onsite"],["services","remote"]]
   },
-  projectFilters: ["All"],
-  projects: [],
+  projectFilters: ["All", "Security"],
+  projects: [
+    {
+      id: "soc-dfir-learning-path",
+      title: { en: "SOC & DFIR Learning Path", ar: "مسار تعلّم SOC و DFIR" },
+      type: "Blue Team",
+      year: "2026",
+      featured: true,
+      categories: ["Security"],
+      status: { en: "In progress", ar: "قيد التنفيذ" },
+      technologies: ["SOC", "DFIR", "TryHackMe", "SANS", "CyberDefenders", "LetsDefend"],
+      image: "assets/images/project-placeholder-1.jpg",
+      github: "https://drive.google.com/file/d/14kQBiI_U17_rzwXpJpSEYnWtblfVYwn1/view",
+      description: {
+        en: "A self-directed, roughly 34-week roadmap toward a SOC analyst role, covering SOC fundamentals and digital forensics and incident response (DFIR).",
+        ar: "خطة تعلّم ذاتية مدتها حوالي 34 أسبوعًا للوصول إلى وظيفة محلل SOC، تغطي أساسيات الـSOC والتحقيق الجنائي الرقمي والاستجابة للحوادث (DFIR)."
+      },
+      problem: {
+        en: "Moving from IT support and system administration into blue team work needs a structured path, not scattered courses.",
+        ar: "الانتقال من الدعم الفني وإدارة الأنظمة إلى الـblue team يحتاج مسارًا منظمًا بدل كورسات متفرقة."
+      },
+      solution: {
+        en: "Following a staged plan: Windows and Active Directory fundamentals, SANS defense and incident handling material, DFIR labs, TryHackMe SOC Level 1, eJPT, threat investigation, then forensics and malware analysis, with hands-on labs on BlueTeamLabs, LetsDefend and CyberDefenders.",
+        ar: "اتباع خطة على مراحل: أساسيات Windows وActive Directory، ثم مواد SANS للدفاع والتعامل مع الحوادث، ثم لابات DFIR، وTryHackMe SOC Level 1، وeJPT، وتحقيقات التهديدات، وبعدها الـforensics وتحليل البرمجيات الخبيثة، مع لابات عملية على BlueTeamLabs وLetsDefend وCyberDefenders."
+      },
+      outcomes: {
+        en: [
+          "Completed the early SOC stages and the free TryHackMe content",
+          "Current position: Mostafa Yahia SOC investigation course (about week 24)",
+          "Next: SANS SEC504, Windows and memory forensics books, malware analysis fundamentals"
+        ],
+        ar: [
+          "خلصت المراحل الأولى من الـSOC والمحتوى المجاني في TryHackMe",
+          "الموضع الحالي: كورس مصطفى يحيى للتحقيق في الـSOC (حوالي الأسبوع 24)",
+          "الجاي: SANS SEC504 وكتب Windows وmemory forensics وأساسيات تحليل البرمجيات الخبيثة"
+        ]
+      }
+    }
+  ],
   credentialImages: [
     {
       name: { en: "Networking Basics", ar: "أساسيات الشبكات" },
